@@ -1,0 +1,1 @@
+The original Aegisub-master.zip was supplied separately in this conversation. It could not be copied into this generated archive by the file-generation runtime. Use the supplied source archive as the upstream reference; see docs/PORTING_NOTES.md.
